@@ -1,4 +1,6 @@
-A Simple demo for manuscript: Multiplexed Subspaces Route Neural Activity Across Brain-wide Networks
+Associated manuscript: Multiplexed Subspaces Route Neural Activity Across Brain-wide Networks
+
+Folder contains subdirectories with datafiles that map probe locations to their corresponding anatomical region as derived from probe tracks/histology referenced to the allen brain atlas. Also included is a small repo that walks through a demo of loading the neural activity across all 4 probes from a recording and parsing them by anatomical locations. End result is a matrix of spiking activity per unit x time for each brain region. Also included a simple correlogram plot to help visualize spiking relationships between regions. 
 
 Corresponds to the data provided at https://doi.org/10.5061/dryad.gxd2547x8 see readme and methods at that link for additional details
 
